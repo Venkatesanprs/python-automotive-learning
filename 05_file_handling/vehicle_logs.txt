@@ -1,0 +1,6 @@
+Model,Battery,Temperature
+BMW iX,82,97
+Mercedes EQS,76,95
+Volvo XC90,18,84
+Jaguar I-PACE,48,92
+BMW i4,14,101
